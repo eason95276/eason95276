@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="274" viewBox="0 0 1200 274" role="img" aria-label="Eason · LLM Evaluation  /  Data Analytics">
+<defs>
+ <linearGradient id="bg" x2="1" y2=".32"><stop stop-color="#0b1728"/><stop offset=".55" stop-color="#10223a"/><stop offset="1" stop-color="#16334b"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#98bed5" opacity=".27"/></pattern>
+ <linearGradient id="gold" x1=".2" y1="0" x2=".7" y2="1"><stop stop-color="#ffcb6f"/><stop offset="1" stop-color="#fb873e"/></linearGradient>
+ <clipPath id="edge"><rect width="1200" height="274" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#edge)">
+<rect width="1200" height="274" fill="url(#bg)"/><rect x="568" width="640" height="274" fill="url(#grid)"/>
+<g transform="translate(904 139) rotate(-16)" fill="none" stroke="#6794aa" stroke-width="2.3">
+ <path d="M-268 -310V310M238 -310V310M238 -285H154A284 284 0 0 0 154 285H238" opacity=".72"/>
+ <circle cx="-268" r="71" opacity=".65"/>
+ <path d="M238 -90H25V90H238" fill="#82bee3" fill-opacity=".055"/>
+ <circle cx="25" r="68" stroke-dasharray="5 7"/>
+ <path d="M25 -68A68 68 0 0 0 25 68 M178 -46A46 46 0 0 0 178 46 M199 -32V32" />
+ <circle cx="180" r="11" stroke="#ffc773" stroke-width="4"/><path d="M191 0H199" stroke="#ffc773" stroke-width="4"/>
+ <g stroke="#86d1d7" stroke-width="3.6" stroke-linecap="round"><path d="M-63 78l16 16m0 -16l-16 16M73 -143l16 16m0 -16l-16 16M-174 -85l16 16m0 -16l-16 16"/></g>
+ <circle cx="-203" cy="19" r="11" stroke="#ffb658" stroke-width="4"/>
+ <path d="M-188 15Q-27 -75 155 -5" stroke="#ffbe63" stroke-width="3.6" stroke-dasharray="8 10" stroke-linecap="round"/>
+ <path d="M141 -20L158 -4L136 0" stroke="#ffbe63" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+ <g transform="translate(-37 -27) rotate(40)">
+  <circle r="44" fill="#0e2138" opacity=".9"/><circle r="38" fill="url(#gold)" stroke="#ffcb77" stroke-width="2"/>
+  <path d="M0 -38V38M-38 0H38M-24 -30Q3 0 -24 30M24 -30Q-3 0 24 30" stroke="#17283a" stroke-width="3.7"/>
+ </g>
+</g>
+<g font-family="Segoe UI,Arial,Microsoft YaHei,sans-serif">
+ <path d="M57 52h36" stroke="#ffb458" stroke-width="5"/><text x="108" y="58" fill="#9bd8dc" font-family="Consolas,monospace" font-size="17" letter-spacing="2.2">@eason95276</text>
+ <text x="52" y="158" font-weight="700" font-size="85" fill="#f4f8fc" letter-spacing="-1">Eason<tspan fill="#ffb75c">.</tspan></text>
+ <text x="56" y="217" fill="#d5e5ee" font-size="23" font-weight="500" letter-spacing=".4">LLM Evaluation  /  Data Analytics</text>
+</g></g></svg>
